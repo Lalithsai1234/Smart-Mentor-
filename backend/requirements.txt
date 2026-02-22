@@ -1,0 +1,9 @@
+
+flask
+whisper
+torch
+numpy
+pandas
+psycopg2
+flask-cors
+python-dotenv
